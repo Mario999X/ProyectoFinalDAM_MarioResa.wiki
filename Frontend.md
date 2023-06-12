@@ -1,6 +1,6 @@
 # Frontend
 
-Bullet Hell video game with competitive online capabilities.
+Bullet Hell arcade videogame with competitive online capabilities.
 
 # Index
 
@@ -53,9 +53,9 @@ Difficulty levels seriously affect the player's stamina, but also the final scor
 - **S**: Move down.
 - **D**: Move right.
 
-- Sc**: Pause.
+- **Esc**: Pause.
 
-- Left Mouse click**: Shoot.
+- **Left Mouse click**: Shoot.
 
 # Attributions
 
