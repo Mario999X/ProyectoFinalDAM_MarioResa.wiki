@@ -2,7 +2,7 @@
 
 ## Index
 
-- [introduction](#introduction)
+- [Introduction](#introduction)
 - [Soported Platforms](#soported-platforms)
 - [Requirements](#requirements)
 - [Applied technologies](#applied-technologies)
