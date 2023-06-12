@@ -68,7 +68,26 @@ If you do not have a desktop environment, there is the [alternative](https://doc
 
 ## Desing
 
-### [Diagrams]()
+### [Diagrams](https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/tree/main/diagrams)
+
+#### Class diagram
+
+<img src = "https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/main/diagrams/Class_diagram.png">
+
+Two main elements of the project are observed, *User* and *Score*.
+
+The relationship is simple, a user can have no score associated with it, or **one** at **maximum**.
+
+In addition, there are **two** roles for users:
+
+- USER
+- ADMIN
+
+#### Entity-Relationship Diagram
+
+<img src = "https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/main/diagrams/Entity_Relationship_diagram.png">
+
+A user obtains a score and can store/update it.
 
 ## How the application works
 
