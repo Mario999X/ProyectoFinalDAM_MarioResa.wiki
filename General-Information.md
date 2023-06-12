@@ -79,7 +79,7 @@ possible **menus** that the user can access, and the capabilities they offer:
 
 ### Welcome Menu
 
-The user could log in, register or play offline; if he/she decided to play online, and after verifying the action performed with the backend, he/she would go to the main menu.
+The user could log in, register or play offline; if the user decided to play online, and after verifying the action performed with the backend, he/she would go to the main menu.
 action performed with the backend, it would go to the main menu.
 
 In addition, it has the options menu and the possibility to close the application.
@@ -124,7 +124,7 @@ This is a simple menu that allows you to adjust certain game settings and is acc
 
 ### Playable Level
 
-The user will be able to play a game, and at the end of the game he will obtain a certain score, if he is in online mode, he will get a
+The user will be able to play a game, and at the end of the game he will obtain a certain score, if the user is in online mode, he will get a
 will be obtained
 the current score of this one, and it will be compared, if the old one is superior to the new one, nothing will be done, but if the obtained one
 is
