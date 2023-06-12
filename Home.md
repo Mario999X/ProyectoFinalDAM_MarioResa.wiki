@@ -8,6 +8,6 @@
 
 ***
 
-1. Introduction
+1. [General Information](https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/wiki/Introduction)
 2. Backend
 3. Frontend
