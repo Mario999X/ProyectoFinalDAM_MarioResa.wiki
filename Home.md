@@ -1,9 +1,9 @@
-<p align="center"> # Welcome to the Sp4ce Survival Wiki! </p>
+# Welcome to the Sp4ce Survival Wiki!
 
 
 ***
 
-Index
+## Index
 
 
 ***
