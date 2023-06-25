@@ -23,6 +23,10 @@ And the chosen name? **Sp4ce Survival!**
 It is a bullet hell arcade oriented to the survival of the player where his main objective will be to obtain the greatest
 possible score.
 
+If you want to download the video game in executable format, it will be done through the following link:
+
+- [Itch.io - Sp4ce Survival](https://mario999x.itch.io/sp4ce-survival)
+
 ## Soported Platforms
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
