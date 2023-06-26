@@ -23,9 +23,14 @@ And the chosen name? **Sp4ce Survival!**
 It is a bullet hell arcade oriented to the survival of the player where his main objective will be to obtain the greatest
 possible score.
 
-If you want to download the video game in executable format, it will be done through the following link:
+### Official Download
 
-- [Itch.io - Sp4ce Survival](https://mario999x.itch.io/sp4ce-survival)
+If you want to download the game in executable format, you must do so from the respective **itch.io** page,
+click on the application icon to navigate to it:
+
+<p align="center">
+	<a href="https://mario999x.itch.io/sp4ce-survival"><img src="https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/main/sp4ce-survival_frontend/icon.png" height="200px"/></a>
+</p>
 
 ## Soported Platforms
 
