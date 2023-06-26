@@ -32,7 +32,7 @@ click on the application icon to navigate to it:
 	<a href="https://mario999x.itch.io/sp4ce-survival"><img src="https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/main/sp4ce-survival_frontend/icon.png" height="200px"/></a>
 </p>
 
-## Soported Platforms
+## Supported Platforms
 
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
  
