@@ -74,7 +74,7 @@ Depending on the application deployment, the database will have the ports expose
 
 ## Documentation
 
-The project has been extensively documented in the [PDF file of the project](https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/dev/docs/Proyecto_Desarrollo_de_aplicaciones_IES_Luis_Vives-Mario_Resa.pdf) in Spanish, both the decision making in the applied technologies and in the operation of the different classes and methods.
+The project has been extensively documented in the [PDF file of the project](https://github.com/Mario999X/ProyectoFinalDAM_MarioResa/blob/main/docs/Proyecto_Desarrollo_de_aplicaciones_IES_Luis_Vives-Mario_Resa.pdf) in Spanish, both the decision making in the applied technologies and in the operation of the different classes and methods.
 
 The classes are documented with KDoc in English, and using an external library, Dokka can be visualized in HTML format.
 
